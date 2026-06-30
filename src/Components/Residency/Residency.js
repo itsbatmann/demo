@@ -66,8 +66,8 @@ useEffect(() => {
         </div>
 
        <div className="image-row">
-  <img src={img4} />
-  <img src={img5} />
+  <img src={img4}  alt='aaa'/>
+  <img src={img5} alt='uoo'/>
 </div>
 
   

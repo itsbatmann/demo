@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import "./Contact.css";
 import Transition from "../Transition/Transition";
-import Thankyou from "../Thankyou/Thankyou";
+
 
 function Contact() {
   const [formData, setFormData] = useState({

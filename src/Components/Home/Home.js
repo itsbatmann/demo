@@ -3,7 +3,7 @@ import React, { useState, useEffect } from "react";
 import "./Home.css";
 
 import img from '../Asssets/img1.jpg'
-import gsap from "gsap";
+
 import Transition from "../Transition/Transition";
 
 

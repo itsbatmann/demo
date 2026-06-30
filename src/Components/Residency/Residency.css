@@ -1,0 +1,119 @@
+.residency-container {
+  width: 100%;
+  padding: 60px;
+  background-color: rgb(252, 252, 252);
+}
+
+/* fonts */
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Great+Vibes&family=Roboto:wght@100;300;400;500;700&display=swap');
+
+/* top section */
+.residency-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+/* text section */
+.residency-text {
+  flex: 1;
+}
+
+.residency-text h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.residency-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  font-family: Roboto;
+  color: #333;
+}
+
+.residency-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.residency-image img {
+  width: 65%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* cards section */
+.residency-cards {
+  margin-top: 120px;  
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+
+.card {
+  flex: 1 1 320px;
+  max-width: 550px;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+
+.card h3 {
+  margin: 12px 5px 6px;
+  font-size: 1.2rem;
+}
+
+.card p {
+  padding: 0 15px 20px;
+  color: #555;
+  font-family: Roboto;
+  font-size: 0.95rem;
+}
+
+.resh1 {
+  height: 400px;
+}
+
+.welcomeh1 {
+  justify-content: center;
+  font-family: Great Vibes;
+  font-size: 6rem;
+  margin-top: 300px;
+  margin-left: 290px;
+}
+
+.image-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 150px;
+  width: 90%;
+}
+
+.image-row img {
+  width: 50%;
+  height: 800px;
+  object-fit: cover;
+  border-radius: 10px;
+}

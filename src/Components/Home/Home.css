@@ -1,0 +1,74 @@
+.home-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@import url('https://fonts.googleapis.com/css2?family=Allura&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Allura&family=Great+Vibes&display=swap');
+.background-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.background-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+
+  z-index: -1;
+  background-color: black;
+
+}
+
+.content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, calc(-50% + 20px));
+  text-align: center;
+  color: rgb(42, 38, 25);
+  opacity: 0;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.content.visible {
+  opacity: 1;
+  transform: translate(-50%, -50%);
+}
+
+h1 {
+  font-size: 12rem;
+  margin: 0.5rem 0;
+  font-family: oswald;
+   color: rgb(255, 255, 255);
+  text-transform: uppercase;
+}
+
+h3 {
+  font-size: 4.5rem;
+  margin: 0.5rem 0;
+  font-family: Great Vibes;
+  color: rgb(227, 222, 170);
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 4rem;
+  }
+  h3 {
+    font-size: 1.5rem;
+  }
+}

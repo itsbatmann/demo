@@ -1,0 +1,48 @@
+.body {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 20px;
+}
+
+.body a {
+  color: rgb(232, 232, 232);
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.body p {
+  margin: 0;
+  display: flex;
+  overflow: hidden;
+  font-size: 24px;
+  padding-top: 10px;
+  font-weight: 300;
+}
+
+@media only screen and (min-width: 768px) {
+  .body {
+    gap: 25px;
+    margin: 40px auto;
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .body p {
+    font-size: 28px;
+  }
+}
+
+@media only screen and (min-width: 1000px) {
+  .body {
+    max-width: 1200px;
+    margin: 50px auto;
+    gap: 30px;
+  }
+
+  .body p {
+    font-size: 36px;
+    padding-right: 10px;
+  }
+}

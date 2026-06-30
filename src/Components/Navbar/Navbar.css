@@ -1,0 +1,68 @@
+.header {
+    background-color: transparent;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 8000;
+    padding: 10px 20px; 
+}
+
+.bar {
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;
+    width: 100%;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.el {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.label {
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin-left: 10px;
+}
+
+.burger {
+    width: 35px;
+    position: relative;
+    pointer-events: none;
+}
+
+.burger::after,
+.burger::before {
+    content: "";
+    height: 2px;
+    width: 100%;
+    background-color: #515151;
+    position: absolute;
+    left: 0;
+    transition: all 0.5s ease;
+}
+
+.burger::before {
+    top: 8px;
+}
+
+.burger::after {
+    top: 16px;
+}
+
+.burgerActive::before {
+    transform: rotate(90deg);
+    top: 12px;
+}
+
+.burgerActive::after {
+    transform: rotate(-90deg);
+    top: 12px;
+}
